@@ -5,7 +5,7 @@ from pathlib import Path
 absolute_plugin_path = str(Path(__file__).parent.parent.parent.parent.parent.parent.absolute())
 sys.path.insert(0, absolute_plugin_path)
 
-from HomeAssistantPlugin.actions.cores.customization_core import customization
+from HomeAssistantPluginRN.actions.cores.customization_core import customization
 
 
 class TestCustomization(unittest.TestCase):

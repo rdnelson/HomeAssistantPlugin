@@ -1,6 +1,6 @@
 from typing import Any
 
-from HomeAssistantPlugin.const import SETTING_HOST, SETTING_PORT, SETTING_SSL, SETTING_TOKEN
+from HomeAssistantPluginRN.const import SETTING_HOST, SETTING_PORT, SETTING_SSL, SETTING_TOKEN
 
 
 class PluginBase:

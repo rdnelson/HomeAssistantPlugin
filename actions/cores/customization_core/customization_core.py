@@ -8,9 +8,9 @@ from gi.repository.Gtk import Button, Align
 
 from GtkHelper.GenerativeUI.ExpanderRow import ExpanderRow
 
-from HomeAssistantPlugin.actions import const as base_const
-from HomeAssistantPlugin.actions.cores.customization_core import customization_const
-from HomeAssistantPlugin.actions.cores.base_core.base_core import BaseCore, requires_initialization
+from HomeAssistantPluginRN.actions import const as base_const
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_const
+from HomeAssistantPluginRN.actions.cores.base_core.base_core import BaseCore, requires_initialization
 
 
 class CustomizationCore(BaseCore):

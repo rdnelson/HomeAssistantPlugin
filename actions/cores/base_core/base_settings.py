@@ -1,6 +1,6 @@
 """Module to manage HomeAssistantPlugin action settings."""
 
-from HomeAssistantPlugin.actions import const
+from HomeAssistantPluginRN.actions import const
 
 DEFAULT_SETTINGS = {
     const.SETTING_VERSION: const.SETTING_VERSION_NUMBER,

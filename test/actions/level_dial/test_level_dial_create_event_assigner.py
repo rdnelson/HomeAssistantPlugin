@@ -10,7 +10,7 @@ absolute_plugin_path = str(Path(__file__).parent.parent.parent.parent.parent.abs
 sys.path.insert(0, absolute_plugin_path)
 
 from src.backend.DeckManagement.InputIdentifier import Input
-from HomeAssistantPlugin.actions.level_dial.level_dial import LevelDial
+from HomeAssistantPluginRN.actions.level_dial.level_dial import LevelDial
 
 
 class TestLevelDialCreateEventAssigner(unittest.TestCase):

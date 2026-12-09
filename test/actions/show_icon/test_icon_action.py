@@ -9,13 +9,13 @@ sys.path.insert(0, absolute_mock_path)
 absolute_plugin_path = str(Path(__file__).parent.parent.parent.parent.parent.absolute())
 sys.path.insert(0, absolute_plugin_path)
 
-from HomeAssistantPlugin.actions.show_icon import icon_const
-from HomeAssistantPlugin.actions.show_icon import icon_helper
-from HomeAssistantPlugin.actions.show_icon.icon_action import ShowIcon
-from HomeAssistantPlugin.actions.show_icon.icon_customization import IconCustomization
-from HomeAssistantPlugin.actions.show_icon.icon_row import IconRow
-from HomeAssistantPlugin.actions.show_icon.icon_settings import ShowIconSettings
-from HomeAssistantPlugin.actions.show_icon.icon_window import IconWindow
+from HomeAssistantPluginRN.actions.show_icon import icon_const
+from HomeAssistantPluginRN.actions.show_icon import icon_helper
+from HomeAssistantPluginRN.actions.show_icon.icon_action import ShowIcon
+from HomeAssistantPluginRN.actions.show_icon.icon_customization import IconCustomization
+from HomeAssistantPluginRN.actions.show_icon.icon_row import IconRow
+from HomeAssistantPluginRN.actions.show_icon.icon_settings import ShowIconSettings
+from HomeAssistantPluginRN.actions.show_icon.icon_window import IconWindow
 
 class TestShowIcon(unittest.TestCase):
 

@@ -6,9 +6,9 @@ from unittest.mock import patch, Mock
 absolute_plugin_path = str(Path(__file__).parent.parent.parent.parent.parent.absolute())
 sys.path.insert(0, absolute_plugin_path)
 
-from HomeAssistantPlugin.actions.show_icon import icon_const
-from HomeAssistantPlugin.actions.show_icon.icon_window import IconWindow
-from HomeAssistantPlugin.actions.show_icon.icon_customization import IconCustomization
+from HomeAssistantPluginRN.actions.show_icon import icon_const
+from HomeAssistantPluginRN.actions.show_icon.icon_window import IconWindow
+from HomeAssistantPluginRN.actions.show_icon.icon_customization import IconCustomization
 
 
 class TestIconWindow(unittest.TestCase):

@@ -9,7 +9,7 @@ sys.path.insert(0, absolute_plugin_path)
 
 # Patch gi.repository.Gdk.RGBA so tests work without GTK installed
 with patch("gi.repository.Gdk.RGBA") as MockRGBA:
-    from HomeAssistantPlugin.actions.cores.customization_core import customization_helper
+    from HomeAssistantPluginRN.actions.cores.customization_core import customization_helper
 
 class TestCustomizationHelper(unittest.TestCase):
     def setUp(self):

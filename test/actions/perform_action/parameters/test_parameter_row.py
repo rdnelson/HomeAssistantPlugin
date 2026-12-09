@@ -9,8 +9,8 @@ sys.path.insert(0, absolute_mock_path)
 absolute_plugin_path = str(Path(__file__).parent.parent.parent.parent.parent.parent.absolute())
 sys.path.insert(0, absolute_plugin_path)
 
-from HomeAssistantPlugin import const as base_const
-from HomeAssistantPlugin.actions.perform_action.parameters.parameter_entry_row import ParameterRow
+from HomeAssistantPluginRN import const as base_const
+from HomeAssistantPluginRN.actions.perform_action.parameters.parameter_entry_row import ParameterRow
 
 
 class TestParameterEntryRow(unittest.TestCase):

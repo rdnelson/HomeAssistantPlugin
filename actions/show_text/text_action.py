@@ -3,15 +3,15 @@ The module for the Home Assistant action that is loaded in StreamController.
 """
 from collections import Counter
 
-from HomeAssistantPlugin.actions.cores.base_core.base_core import requires_initialization
-from HomeAssistantPlugin.actions.cores.customization_core import customization_const
-from HomeAssistantPlugin.actions.cores.customization_core.customization_core import CustomizationCore
-from HomeAssistantPlugin.actions.show_text import text_const
-from HomeAssistantPlugin.actions.show_text import text_helper
-from HomeAssistantPlugin.actions.show_text.text_customization import TextCustomization
-from HomeAssistantPlugin.actions.show_text.text_row import TextRow
-from HomeAssistantPlugin.actions.show_text.text_settings import ShowTextSettings
-from HomeAssistantPlugin.actions.show_text.text_window import TextWindow
+from HomeAssistantPluginRN.actions.cores.base_core.base_core import requires_initialization
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_const
+from HomeAssistantPluginRN.actions.cores.customization_core.customization_core import CustomizationCore
+from HomeAssistantPluginRN.actions.show_text import text_const
+from HomeAssistantPluginRN.actions.show_text import text_helper
+from HomeAssistantPluginRN.actions.show_text.text_customization import TextCustomization
+from HomeAssistantPluginRN.actions.show_text.text_row import TextRow
+from HomeAssistantPluginRN.actions.show_text.text_settings import ShowTextSettings
+from HomeAssistantPluginRN.actions.show_text.text_window import TextWindow
 
 from GtkHelper.GenerativeUI.ColorButtonRow import ColorButtonRow
 from GtkHelper.GenerativeUI.ComboRow import ComboRow

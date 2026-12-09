@@ -6,7 +6,7 @@ from unittest.mock import patch
 absolute_plugin_path = str(Path(__file__).parent.parent.parent.parent.absolute())
 sys.path.insert(0, absolute_plugin_path)
 
-from HomeAssistantPlugin.backend.home_assistant_backend import HomeAssistantBackend
+from HomeAssistantPluginRN.backend.home_assistant_backend import HomeAssistantBackend
 
 
 class TestBackendInitAndSetters(unittest.TestCase):

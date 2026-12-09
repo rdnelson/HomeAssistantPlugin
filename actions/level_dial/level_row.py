@@ -1,10 +1,10 @@
 """The module for the Level Dial customization row."""
 
-from HomeAssistantPlugin.actions.cores.customization_core import customization_helper
-from HomeAssistantPlugin.actions.cores.customization_core.customization_row import CustomizationRow
-from HomeAssistantPlugin.actions.cores.customization_core.customization_settings import CustomizationSettings
-from HomeAssistantPlugin.actions.level_dial import level_const
-from HomeAssistantPlugin.actions.level_dial.level_customization import LevelDialCustomization
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_helper
+from HomeAssistantPluginRN.actions.cores.customization_core.customization_row import CustomizationRow
+from HomeAssistantPluginRN.actions.cores.customization_core.customization_settings import CustomizationSettings
+from HomeAssistantPluginRN.actions.level_dial import level_const
+from HomeAssistantPluginRN.actions.level_dial.level_customization import LevelDialCustomization
 
 
 def get_value(state: dict, customization: LevelDialCustomization):

@@ -6,9 +6,9 @@ from unittest.mock import patch, Mock, call, ANY
 absolute_plugin_path = str(Path(__file__).parent.parent.parent.parent.parent.absolute())
 sys.path.insert(0, absolute_plugin_path)
 
-from HomeAssistantPlugin.actions.show_text import text_const
-from HomeAssistantPlugin.actions.show_text.text_window import TextWindow
-from HomeAssistantPlugin.actions.show_text.text_customization import TextCustomization
+from HomeAssistantPluginRN.actions.show_text import text_const
+from HomeAssistantPluginRN.actions.show_text.text_window import TextWindow
+from HomeAssistantPluginRN.actions.show_text.text_customization import TextCustomization
 
 
 class TestTextWindow(unittest.TestCase):

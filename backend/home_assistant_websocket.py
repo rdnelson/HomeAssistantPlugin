@@ -5,7 +5,7 @@ from ssl import CERT_NONE, SSLEOFError
 from time import sleep
 from typing import Any, Callable
 
-from HomeAssistantPlugin.backend import backend_const
+from HomeAssistantPluginRN.backend import backend_const
 from loguru import logger as log
 from websocket import WebSocketApp, WebSocketException, WebSocketAddressException
 

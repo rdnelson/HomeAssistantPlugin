@@ -1,7 +1,7 @@
 """Module for the ParameterComboRow."""
 from GtkHelper.ComboRow import BaseComboRowItem
 from GtkHelper.GenerativeUI.ComboRow import ComboRow
-from HomeAssistantPlugin.actions.perform_action.parameters.parameter_row import ParameterRow
+from HomeAssistantPluginRN.actions.perform_action.parameters.parameter_row import ParameterRow
 
 
 class ParameterComboRow(ParameterRow, ComboRow):

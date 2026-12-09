@@ -21,14 +21,14 @@ from GtkHelper.GenerativeUI.EntryRow import EntryRow
 from GtkHelper.GenerativeUI.ScaleRow import ScaleRow
 from src.backend.DeckManagement.InputIdentifier import Input
 from src.backend.PluginManager.EventAssigner import EventAssigner
-from HomeAssistantPlugin.actions.cores.customization_core import customization_helper
-from HomeAssistantPlugin.actions.cores.customization_core.customization_core import CustomizationCore
-from HomeAssistantPlugin.actions.cores.base_core.base_core import requires_initialization
-from HomeAssistantPlugin.actions.level_dial import level_const
-from HomeAssistantPlugin.actions.level_dial.level_customization import LevelDialCustomization
-from HomeAssistantPlugin.actions.level_dial.level_row import LevelDialRow
-from HomeAssistantPlugin.actions.level_dial.level_settings import LevelDialSettings
-from HomeAssistantPlugin.actions.level_dial.level_window import LevelDialWindow
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_helper
+from HomeAssistantPluginRN.actions.cores.customization_core.customization_core import CustomizationCore
+from HomeAssistantPluginRN.actions.cores.base_core.base_core import requires_initialization
+from HomeAssistantPluginRN.actions.level_dial import level_const
+from HomeAssistantPluginRN.actions.level_dial.level_customization import LevelDialCustomization
+from HomeAssistantPluginRN.actions.level_dial.level_row import LevelDialRow
+from HomeAssistantPluginRN.actions.level_dial.level_settings import LevelDialSettings
+from HomeAssistantPluginRN.actions.level_dial.level_window import LevelDialWindow
 
 # Load MDI icons once at import time
 _MDI_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "assets", "mdi-svg.json")

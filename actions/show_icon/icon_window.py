@@ -13,11 +13,11 @@ from gi.repository.Gtk import Button, FileDialog, FileFilter
 
 from loguru import logger as log
 
-from HomeAssistantPlugin.actions import const as base_const
-from HomeAssistantPlugin.actions.cores.customization_core import customization_helper
-from HomeAssistantPlugin.actions.cores.customization_core.customization_window import CustomizationWindow
-from HomeAssistantPlugin.actions.show_icon import icon_const, icon_helper
-from HomeAssistantPlugin.actions.show_icon.icon_customization import IconCustomization
+from HomeAssistantPluginRN.actions import const as base_const
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_helper
+from HomeAssistantPluginRN.actions.cores.customization_core.customization_window import CustomizationWindow
+from HomeAssistantPluginRN.actions.show_icon import icon_const, icon_helper
+from HomeAssistantPluginRN.actions.show_icon.icon_customization import IconCustomization
 
 
 class IconWindow(CustomizationWindow):

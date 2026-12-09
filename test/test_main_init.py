@@ -12,12 +12,12 @@ sys.path.insert(0, absolute_plugin_path)
 from src.backend.PluginManager.ActionInputSupport import ActionInputSupport
 from src.backend.DeckManagement.InputIdentifier import Input
 
-from HomeAssistantPlugin import const
-from HomeAssistantPlugin.main import HomeAssistant
-from HomeAssistantPlugin.actions.perform_action.perform_const import PERFORM_ACTION
-from HomeAssistantPlugin.actions.show_icon.icon_const import SHOW_ICON
-from HomeAssistantPlugin.actions.show_text.text_const import SHOW_TEXT
-from HomeAssistantPlugin.actions.level_dial.level_const import LEVEL_DIAL
+from HomeAssistantPluginRN import const
+from HomeAssistantPluginRN.main import HomeAssistant
+from HomeAssistantPluginRN.actions.perform_action.perform_const import PERFORM_ACTION
+from HomeAssistantPluginRN.actions.show_icon.icon_const import SHOW_ICON
+from HomeAssistantPluginRN.actions.show_text.text_const import SHOW_TEXT
+from HomeAssistantPluginRN.actions.level_dial.level_const import LEVEL_DIAL
 
 
 class TestMainInit(unittest.TestCase):

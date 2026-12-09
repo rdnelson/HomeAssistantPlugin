@@ -1,7 +1,7 @@
 """Module to manage action settings."""
 
-from HomeAssistantPlugin.actions.cores.base_core.base_settings import BaseSettings
-from HomeAssistantPlugin.actions.perform_action import perform_const
+from HomeAssistantPluginRN.actions.cores.base_core.base_settings import BaseSettings
+from HomeAssistantPluginRN.actions.perform_action import perform_const
 
 DEFAULT_SETTINGS = {
     perform_const.SETTING_ACTION: perform_const.EMPTY_STRING,

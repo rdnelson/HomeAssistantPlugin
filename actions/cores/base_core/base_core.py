@@ -3,8 +3,8 @@
 import threading
 
 import gi
-from HomeAssistantPlugin.actions import const
-from HomeAssistantPlugin.actions.cores.base_core.migrate import migrate_settings
+from HomeAssistantPluginRN.actions import const
+from HomeAssistantPluginRN.actions.cores.base_core.migrate import migrate_settings
 
 from GtkHelper.GenerativeUI.ComboRow import ComboRow
 from src.backend.PluginManager.ActionCore import ActionCore

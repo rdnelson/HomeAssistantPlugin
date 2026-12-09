@@ -4,10 +4,10 @@ Module for text related operations.
 import logging as log
 from typing import Any
 
-from HomeAssistantPlugin.actions.cores.customization_core import customization_const
-from HomeAssistantPlugin.actions.show_text import text_const
-from HomeAssistantPlugin.actions.show_text.text_customization import TextCustomization
-from HomeAssistantPlugin.actions.show_text.text_settings import ShowTextSettings
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_const
+from HomeAssistantPluginRN.actions.show_text import text_const
+from HomeAssistantPluginRN.actions.show_text.text_customization import TextCustomization
+from HomeAssistantPluginRN.actions.show_text.text_settings import ShowTextSettings
 
 
 def get_text(state: dict, settings: ShowTextSettings, is_connected: bool) -> tuple[str, str, int, str, int, str]:

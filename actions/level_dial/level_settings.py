@@ -2,10 +2,10 @@
 
 import copy
 
-from HomeAssistantPlugin.actions.level_dial import level_const
-from HomeAssistantPlugin.actions.cores.customization_core import customization_const
-from HomeAssistantPlugin.actions.cores.customization_core.customization_settings import CustomizationSettings
-from HomeAssistantPlugin.actions.level_dial.level_customization import LevelDialCustomization
+from HomeAssistantPluginRN.actions.level_dial import level_const
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_const
+from HomeAssistantPluginRN.actions.cores.customization_core.customization_settings import CustomizationSettings
+from HomeAssistantPluginRN.actions.level_dial.level_customization import LevelDialCustomization
 
 DEFAULT_SETTINGS = {
     level_const.SETTING_STEP: level_const.DEFAULT_STEP,

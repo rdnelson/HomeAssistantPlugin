@@ -6,10 +6,10 @@ import json
 import logging
 import os
 
-from HomeAssistantPlugin.actions.cores.customization_core import customization_helper
-from HomeAssistantPlugin.actions.show_icon import icon_const
-from HomeAssistantPlugin.actions.show_icon.icon_customization import IconCustomization
-from HomeAssistantPlugin.actions.show_icon.icon_settings import ShowIconSettings
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_helper
+from HomeAssistantPluginRN.actions.show_icon import icon_const
+from HomeAssistantPluginRN.actions.show_icon.icon_customization import IconCustomization
+from HomeAssistantPluginRN.actions.show_icon.icon_settings import ShowIconSettings
 
 MDI_FILENAME = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../..",
                             icon_const.MDI_SVG_JSON)

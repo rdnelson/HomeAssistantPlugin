@@ -23,7 +23,7 @@ class TestCustomizationSettings(unittest.TestCase):
         self.MockCustomization = self.customization_patch.start()
 
         # Import after patching
-        from HomeAssistantPlugin.actions.cores.customization_core import customization_settings
+        from HomeAssistantPluginRN.actions.cores.customization_core import customization_settings
         self.customization_settings = customization_settings
 
         # Setup mocks for dependencies

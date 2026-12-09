@@ -6,8 +6,8 @@ from threading import Lock, Thread
 from time import sleep
 from typing import Callable, Any, Optional
 
-from HomeAssistantPlugin.backend import backend_const
-from HomeAssistantPlugin.backend.home_assistant_websocket import HomeAssistantWebsocket
+from HomeAssistantPluginRN.backend import backend_const
+from HomeAssistantPluginRN.backend.home_assistant_websocket import HomeAssistantWebsocket
 from gi.repository import GLib
 from loguru import logger as log
 

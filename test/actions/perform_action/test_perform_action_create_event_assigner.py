@@ -10,8 +10,8 @@ absolute_plugin_path = str(Path(__file__).parent.parent.parent.parent.parent.abs
 sys.path.insert(0, absolute_plugin_path)
 
 from src.backend.DeckManagement.InputIdentifier import Input
-from HomeAssistantPlugin.actions.perform_action import perform_const
-from HomeAssistantPlugin.actions.perform_action.perform_action import PerformAction
+from HomeAssistantPluginRN.actions.perform_action import perform_const
+from HomeAssistantPluginRN.actions.perform_action.perform_action import PerformAction
 
 
 class TestPerformActionCreateEventAssigner(unittest.TestCase):

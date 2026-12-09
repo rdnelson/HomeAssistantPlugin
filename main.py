@@ -20,19 +20,19 @@ from src.backend.PluginManager.ActionInputSupport import ActionInputSupport
 from src.backend.PluginManager.PluginBase import PluginBase
 from src.backend.DeckManagement.InputIdentifier import Input
 
-from HomeAssistantPlugin import const
-from HomeAssistantPlugin.actions.show_icon.icon_const import SHOW_ICON
-from HomeAssistantPlugin.actions.show_icon.icon_action import ShowIcon
-from HomeAssistantPlugin.actions.show_text.text_const import SHOW_TEXT
-from HomeAssistantPlugin.actions.show_text.text_action import ShowText
-from HomeAssistantPlugin.actions.perform_action.perform_const import PERFORM_ACTION
-from HomeAssistantPlugin.actions.perform_action.perform_action import PerformAction
-from HomeAssistantPlugin.actions.level_dial.level_const import LEVEL_DIAL
-from HomeAssistantPlugin.actions.level_dial.level_dial import LevelDial
-from HomeAssistantPlugin.backend import backend_const
+from HomeAssistantPluginRN import const
+from HomeAssistantPluginRN.actions.show_icon.icon_const import SHOW_ICON
+from HomeAssistantPluginRN.actions.show_icon.icon_action import ShowIcon
+from HomeAssistantPluginRN.actions.show_text.text_const import SHOW_TEXT
+from HomeAssistantPluginRN.actions.show_text.text_action import ShowText
+from HomeAssistantPluginRN.actions.perform_action.perform_const import PERFORM_ACTION
+from HomeAssistantPluginRN.actions.perform_action.perform_action import PerformAction
+from HomeAssistantPluginRN.actions.level_dial.level_const import LEVEL_DIAL
+from HomeAssistantPluginRN.actions.level_dial.level_dial import LevelDial
+from HomeAssistantPluginRN.backend import backend_const
 
-from HomeAssistantPlugin.backend.home_assistant_backend import HomeAssistantBackend
-from HomeAssistantPlugin.connection_settings.connection_settings import ConnectionSettings
+from HomeAssistantPluginRN.backend.home_assistant_backend import HomeAssistantBackend
+from HomeAssistantPluginRN.connection_settings.connection_settings import ConnectionSettings
 
 
 class HomeAssistant(PluginBase):  # pylint: disable=too-few-public-methods

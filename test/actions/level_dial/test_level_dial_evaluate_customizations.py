@@ -8,8 +8,8 @@ sys.path.insert(0, absolute_mock_path)
 absolute_plugin_path = str(Path(__file__).parent.parent.parent.parent.parent.absolute())
 sys.path.insert(0, absolute_plugin_path)
 
-from HomeAssistantPlugin.actions.level_dial.level_dial import _evaluate_customizations
-from HomeAssistantPlugin.actions.level_dial.level_customization import LevelDialCustomization
+from HomeAssistantPluginRN.actions.level_dial.level_dial import _evaluate_customizations
+from HomeAssistantPluginRN.actions.level_dial.level_customization import LevelDialCustomization
 
 
 class TestEvaluateCustomizations(unittest.TestCase):

@@ -1,7 +1,7 @@
-from HomeAssistantPlugin.actions import const
-from HomeAssistantPlugin.actions.cores.customization_core import customization_const
-from HomeAssistantPlugin.actions.show_icon import icon_const
-from HomeAssistantPlugin.actions.show_icon.icon_settings import ShowIconSettings
+from HomeAssistantPluginRN.actions import const
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_const
+from HomeAssistantPluginRN.actions.show_icon import icon_const
+from HomeAssistantPluginRN.actions.show_icon.icon_settings import ShowIconSettings
 
 
 def migrate_settings(action) -> None:

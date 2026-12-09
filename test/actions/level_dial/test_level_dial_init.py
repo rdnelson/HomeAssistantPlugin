@@ -9,11 +9,11 @@ sys.path.insert(0, absolute_mock_path)
 absolute_plugin_path = str(Path(__file__).parent.parent.parent.parent.parent.absolute())
 sys.path.insert(0, absolute_plugin_path)
 
-from HomeAssistantPlugin.actions.level_dial.level_dial import LevelDial
-from HomeAssistantPlugin.actions.level_dial.level_customization import LevelDialCustomization
-from HomeAssistantPlugin.actions.level_dial.level_row import LevelDialRow
-from HomeAssistantPlugin.actions.level_dial.level_settings import LevelDialSettings
-from HomeAssistantPlugin.actions.level_dial.level_window import LevelDialWindow
+from HomeAssistantPluginRN.actions.level_dial.level_dial import LevelDial
+from HomeAssistantPluginRN.actions.level_dial.level_customization import LevelDialCustomization
+from HomeAssistantPluginRN.actions.level_dial.level_row import LevelDialRow
+from HomeAssistantPluginRN.actions.level_dial.level_settings import LevelDialSettings
+from HomeAssistantPluginRN.actions.level_dial.level_window import LevelDialWindow
 
 
 class TestLevelDialInit(unittest.TestCase):

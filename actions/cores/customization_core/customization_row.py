@@ -4,9 +4,9 @@ The module for the Home Assistant customization row.
 from typing import Any
 
 import gi
-from HomeAssistantPlugin.actions.cores.customization_core import customization_const
-from HomeAssistantPlugin.actions.cores.customization_core.customization import Customization
-from HomeAssistantPlugin.actions.cores.customization_core.customization_settings import CustomizationSettings
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_const
+from HomeAssistantPluginRN.actions.cores.customization_core.customization import Customization
+from HomeAssistantPluginRN.actions.cores.customization_core.customization_settings import CustomizationSettings
 
 gi.require_version("Gtk", "4.0")
 gi.require_version("Adw", "1")

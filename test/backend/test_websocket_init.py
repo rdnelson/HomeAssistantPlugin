@@ -6,7 +6,7 @@ from unittest.mock import patch, Mock
 absolute_plugin_path = str(Path(__file__).parent.parent.parent.parent.absolute())
 sys.path.insert(0, absolute_plugin_path)
 
-from HomeAssistantPlugin.backend.home_assistant_websocket import HomeAssistantWebsocket, _on_error
+from HomeAssistantPluginRN.backend.home_assistant_websocket import HomeAssistantWebsocket, _on_error
 
 
 class TestWebsocketInit(unittest.TestCase):

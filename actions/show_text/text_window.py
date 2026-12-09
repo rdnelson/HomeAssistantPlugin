@@ -5,11 +5,11 @@ The module for the Home Assistant customization text window.
 from functools import partial
 from typing import Callable
 
-from HomeAssistantPlugin.actions import const as base_const
-from HomeAssistantPlugin.actions.cores.customization_core import customization_helper
-from HomeAssistantPlugin.actions.cores.customization_core.customization_window import CustomizationWindow
-from HomeAssistantPlugin.actions.show_text import text_const
-from HomeAssistantPlugin.actions.show_text.text_customization import TextCustomization
+from HomeAssistantPluginRN.actions import const as base_const
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_helper
+from HomeAssistantPluginRN.actions.cores.customization_core.customization_window import CustomizationWindow
+from HomeAssistantPluginRN.actions.show_text import text_const
+from HomeAssistantPluginRN.actions.show_text.text_customization import TextCustomization
 from gi.repository.Gtk import StringObject
 
 

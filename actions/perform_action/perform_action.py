@@ -5,11 +5,11 @@ The module for the Home Assistant action that is loaded in StreamController.
 import json
 from json import JSONDecodeError
 
-from HomeAssistantPlugin.actions.cores.base_core.base_core import BaseCore, requires_initialization, \
+from HomeAssistantPluginRN.actions.cores.base_core.base_core import BaseCore, requires_initialization, \
     set_substring_search
-from HomeAssistantPlugin.actions.perform_action import perform_const
-from HomeAssistantPlugin.actions.perform_action.parameters import parameters_helper
-from HomeAssistantPlugin.actions.perform_action.perform_settings import PerformActionSettings
+from HomeAssistantPluginRN.actions.perform_action import perform_const
+from HomeAssistantPluginRN.actions.perform_action.parameters import parameters_helper
+from HomeAssistantPluginRN.actions.perform_action.perform_settings import PerformActionSettings
 
 from GtkHelper.GenerativeUI.ComboRow import ComboRow
 from GtkHelper.GenerativeUI.ExpanderRow import ExpanderRow

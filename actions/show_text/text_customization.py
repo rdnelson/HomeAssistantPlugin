@@ -4,9 +4,9 @@ Modul to manage text customizations.
 
 from typing import Any
 
-from HomeAssistantPlugin.actions.cores.customization_core import customization_const
-from HomeAssistantPlugin.actions.cores.customization_core.customization import Customization
-from HomeAssistantPlugin.actions.show_text import text_const
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_const
+from HomeAssistantPluginRN.actions.cores.customization_core.customization import Customization
+from HomeAssistantPluginRN.actions.show_text import text_const
 
 
 class TextCustomization(Customization):

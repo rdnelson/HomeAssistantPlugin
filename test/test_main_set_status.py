@@ -9,8 +9,8 @@ sys.path.insert(0, absolute_mock_path)
 absolute_plugin_path = str(Path(__file__).parent.parent.parent.absolute())
 sys.path.insert(0, absolute_plugin_path)
 
-from HomeAssistantPlugin import const
-from HomeAssistantPlugin.main import HomeAssistant
+from HomeAssistantPluginRN import const
+from HomeAssistantPluginRN.main import HomeAssistant
 
 
 class TestMainSetStatus(unittest.TestCase):

@@ -10,9 +10,9 @@ sys.path.insert(0, absolute_mock_path)
 absolute_plugin_path = str(Path(__file__).parent.parent.parent.parent.parent.parent.absolute())
 sys.path.insert(0, absolute_plugin_path)
 
-from HomeAssistantPlugin.actions.perform_action import perform_const
-from HomeAssistantPlugin.actions.perform_action.perform_settings import PerformActionSettings
-from HomeAssistantPlugin.actions.perform_action.perform_settings import DEFAULT_SETTINGS
+from HomeAssistantPluginRN.actions.perform_action import perform_const
+from HomeAssistantPluginRN.actions.perform_action.perform_settings import PerformActionSettings
+from HomeAssistantPluginRN.actions.perform_action.perform_settings import DEFAULT_SETTINGS
 
 
 class TestPerformActionSettingsInit(unittest.TestCase):

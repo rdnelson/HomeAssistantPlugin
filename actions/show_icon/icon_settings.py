@@ -1,9 +1,9 @@
 """Module to manage action settings."""
 
-from HomeAssistantPlugin.actions.cores.customization_core import customization_const
-from HomeAssistantPlugin.actions.cores.customization_core.customization_settings import CustomizationSettings
-from HomeAssistantPlugin.actions.show_icon import icon_const
-from HomeAssistantPlugin.actions.show_icon.icon_customization import IconCustomization
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_const
+from HomeAssistantPluginRN.actions.cores.customization_core.customization_settings import CustomizationSettings
+from HomeAssistantPluginRN.actions.show_icon import icon_const
+from HomeAssistantPluginRN.actions.show_icon.icon_customization import IconCustomization
 
 DEFAULT_SETTINGS = {
     icon_const.SETTING_ICON: icon_const.EMPTY_STRING,

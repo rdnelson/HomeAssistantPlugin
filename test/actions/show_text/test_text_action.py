@@ -9,13 +9,13 @@ sys.path.insert(0, absolute_mock_path)
 absolute_plugin_path = str(Path(__file__).parent.parent.parent.parent.parent.absolute())
 sys.path.insert(0, absolute_plugin_path)
 
-from HomeAssistantPlugin.actions.cores.customization_core import customization_const
-from HomeAssistantPlugin.actions.show_text import text_const
-from HomeAssistantPlugin.actions.show_text.text_action import ShowText
-from HomeAssistantPlugin.actions.show_text.text_customization import TextCustomization
-from HomeAssistantPlugin.actions.show_text.text_row import TextRow
-from HomeAssistantPlugin.actions.show_text.text_settings import ShowTextSettings
-from HomeAssistantPlugin.actions.show_text.text_window import TextWindow
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_const
+from HomeAssistantPluginRN.actions.show_text import text_const
+from HomeAssistantPluginRN.actions.show_text.text_action import ShowText
+from HomeAssistantPluginRN.actions.show_text.text_customization import TextCustomization
+from HomeAssistantPluginRN.actions.show_text.text_row import TextRow
+from HomeAssistantPluginRN.actions.show_text.text_settings import ShowTextSettings
+from HomeAssistantPluginRN.actions.show_text.text_window import TextWindow
 
 
 class TestShowText(unittest.TestCase):

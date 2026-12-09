@@ -1,7 +1,7 @@
 """Module for the ParameterSwitchRow."""
 from GtkHelper.GenerativeUI.SwitchRow import SwitchRow
 
-from HomeAssistantPlugin.actions.perform_action.parameters.parameter_row import ParameterRow
+from HomeAssistantPluginRN.actions.perform_action.parameters.parameter_row import ParameterRow
 
 
 class ParameterSwitchRow(ParameterRow, SwitchRow):

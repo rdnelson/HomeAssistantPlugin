@@ -1,12 +1,12 @@
 """Module for action parameter operations."""
-from HomeAssistantPlugin.actions.perform_action import perform_const
-from HomeAssistantPlugin.actions.perform_action.parameters.parameter_combo_row import \
+from HomeAssistantPluginRN.actions.perform_action import perform_const
+from HomeAssistantPluginRN.actions.perform_action.parameters.parameter_combo_row import \
     ParameterComboRow
-from HomeAssistantPlugin.actions.perform_action.parameters.parameter_entry_row import \
+from HomeAssistantPluginRN.actions.perform_action.parameters.parameter_entry_row import \
     ParameterEntryRow
-from HomeAssistantPlugin.actions.perform_action.parameters.parameter_scale_row import \
+from HomeAssistantPluginRN.actions.perform_action.parameters.parameter_scale_row import \
     ParameterScaleRow
-from HomeAssistantPlugin.actions.perform_action.parameters.parameter_switch_row import \
+from HomeAssistantPluginRN.actions.perform_action.parameters.parameter_switch_row import \
     ParameterSwitchRow
 
 

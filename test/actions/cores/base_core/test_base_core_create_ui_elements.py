@@ -9,8 +9,8 @@ sys.path.insert(0, absolute_mock_path)
 absolute_plugin_path = str(Path(__file__).parent.parent.parent.parent.parent.parent.absolute())
 sys.path.insert(0, absolute_plugin_path)
 
-from HomeAssistantPlugin.actions import const
-from HomeAssistantPlugin.actions.cores.base_core.base_core import BaseCore, set_substring_search
+from HomeAssistantPluginRN.actions import const
+from HomeAssistantPluginRN.actions.cores.base_core.base_core import BaseCore, set_substring_search
 
 
 class TestBaseCoreCreateUiElements(unittest.TestCase):

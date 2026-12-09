@@ -1,7 +1,7 @@
 """Module for the ParameterScaleRow."""
 
 from GtkHelper.GenerativeUI.ScaleRow import ScaleRow
-from HomeAssistantPlugin.actions.perform_action.parameters.parameter_row import ParameterRow
+from HomeAssistantPluginRN.actions.perform_action.parameters.parameter_row import ParameterRow
 
 
 class ParameterScaleRow(ParameterRow, ScaleRow):

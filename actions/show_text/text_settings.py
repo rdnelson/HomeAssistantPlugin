@@ -1,9 +1,9 @@
 """Module to manage action settings."""
 
-from HomeAssistantPlugin.actions.cores.customization_core import customization_const
-from HomeAssistantPlugin.actions.cores.customization_core.customization_settings import CustomizationSettings
-from HomeAssistantPlugin.actions.show_text import text_const
-from HomeAssistantPlugin.actions.show_text.text_customization import TextCustomization
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_const
+from HomeAssistantPluginRN.actions.cores.customization_core.customization_settings import CustomizationSettings
+from HomeAssistantPluginRN.actions.show_text import text_const
+from HomeAssistantPluginRN.actions.show_text.text_customization import TextCustomization
 
 DEFAULT_SETTINGS = {
     text_const.SETTING_POSITION: text_const.DEFAULT_POSITION,

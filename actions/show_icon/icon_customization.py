@@ -4,9 +4,9 @@ Modul to manage icon customizations.
 
 from typing import Any
 
-from HomeAssistantPlugin.actions.cores.customization_core import customization_const
-from HomeAssistantPlugin.actions.cores.customization_core.customization import Customization
-from HomeAssistantPlugin.actions.show_icon import icon_const
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_const
+from HomeAssistantPluginRN.actions.cores.customization_core.customization import Customization
+from HomeAssistantPluginRN.actions.show_icon import icon_const
 
 
 class IconCustomization(Customization):

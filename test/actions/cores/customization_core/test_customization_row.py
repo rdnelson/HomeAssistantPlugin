@@ -31,7 +31,7 @@ class TestCustomizationRow(unittest.TestCase):
         self.mock_gtk_window_init = self.gtk_window_init_patch.start()
 
         # Patch add_suffix method to avoid GTK widget type errors
-        from HomeAssistantPlugin.actions.cores.customization_core import customization_row
+        from HomeAssistantPluginRN.actions.cores.customization_core import customization_row
         self.customization_row = customization_row
         self.add_suffix_patch = patch.object(
             self.customization_row.CustomizationRow, "add_suffix"

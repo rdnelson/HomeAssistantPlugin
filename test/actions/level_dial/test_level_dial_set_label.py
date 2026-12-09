@@ -9,7 +9,7 @@ sys.path.insert(0, absolute_mock_path)
 absolute_plugin_path = str(Path(__file__).parent.parent.parent.parent.parent.absolute())
 sys.path.insert(0, absolute_plugin_path)
 
-from HomeAssistantPlugin.actions.level_dial.level_dial import LevelDial
+from HomeAssistantPluginRN.actions.level_dial.level_dial import LevelDial
 
 
 def _make_instance(init_mock, control_indices=None, action_count=1, image_control=0):

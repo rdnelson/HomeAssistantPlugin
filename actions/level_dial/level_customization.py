@@ -2,9 +2,9 @@
 
 from typing import Any
 
-from HomeAssistantPlugin.actions.cores.customization_core import customization_const
-from HomeAssistantPlugin.actions.cores.customization_core.customization import Customization
-from HomeAssistantPlugin.actions.level_dial import level_const
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_const
+from HomeAssistantPluginRN.actions.cores.customization_core.customization import Customization
+from HomeAssistantPluginRN.actions.level_dial import level_const
 
 
 class LevelDialCustomization(Customization):

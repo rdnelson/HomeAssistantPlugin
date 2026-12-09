@@ -1,11 +1,11 @@
 """
 The module for the Home Assistant customization row.
 """
-from HomeAssistantPlugin.actions.cores.customization_core import customization_helper
-from HomeAssistantPlugin.actions.cores.customization_core.customization_row import CustomizationRow
-from HomeAssistantPlugin.actions.show_text import text_helper, text_const
-from HomeAssistantPlugin.actions.show_text.text_customization import TextCustomization
-from HomeAssistantPlugin.actions.show_text.text_settings import ShowTextSettings
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_helper
+from HomeAssistantPluginRN.actions.cores.customization_core.customization_row import CustomizationRow
+from HomeAssistantPluginRN.actions.show_text import text_helper, text_const
+from HomeAssistantPluginRN.actions.show_text.text_customization import TextCustomization
+from HomeAssistantPluginRN.actions.show_text.text_settings import ShowTextSettings
 
 
 class TextRow(CustomizationRow):

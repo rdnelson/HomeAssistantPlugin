@@ -1,8 +1,8 @@
 """Module to manage HomeAssistantPlugin action settings."""
 
-from HomeAssistantPlugin.actions.cores.base_core.base_settings import BaseSettings
-from HomeAssistantPlugin.actions.cores.customization_core import customization_const
-from HomeAssistantPlugin.actions.cores.customization_core.customization import Customization
+from HomeAssistantPluginRN.actions.cores.base_core.base_settings import BaseSettings
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_const
+from HomeAssistantPluginRN.actions.cores.customization_core.customization import Customization
 
 
 class CustomizationSettings(BaseSettings):

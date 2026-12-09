@@ -12,13 +12,13 @@ from gi.repository.Gtk import Align, Button, FileDialog, FileFilter
 
 from loguru import logger as log
 
-from HomeAssistantPlugin.actions.cores.base_core.base_core import requires_initialization
-from HomeAssistantPlugin.actions.cores.customization_core.customization_core import CustomizationCore
-from HomeAssistantPlugin.actions.show_icon import icon_const, icon_helper
-from HomeAssistantPlugin.actions.show_icon.icon_customization import IconCustomization
-from HomeAssistantPlugin.actions.show_icon.icon_row import IconRow
-from HomeAssistantPlugin.actions.show_icon.icon_settings import ShowIconSettings
-from HomeAssistantPlugin.actions.show_icon.icon_window import IconWindow
+from HomeAssistantPluginRN.actions.cores.base_core.base_core import requires_initialization
+from HomeAssistantPluginRN.actions.cores.customization_core.customization_core import CustomizationCore
+from HomeAssistantPluginRN.actions.show_icon import icon_const, icon_helper
+from HomeAssistantPluginRN.actions.show_icon.icon_customization import IconCustomization
+from HomeAssistantPluginRN.actions.show_icon.icon_row import IconRow
+from HomeAssistantPluginRN.actions.show_icon.icon_settings import ShowIconSettings
+from HomeAssistantPluginRN.actions.show_icon.icon_window import IconWindow
 
 from GtkHelper.GenerativeUI.ColorButtonRow import ColorButtonRow
 from GtkHelper.GenerativeUI.EntryRow import EntryRow

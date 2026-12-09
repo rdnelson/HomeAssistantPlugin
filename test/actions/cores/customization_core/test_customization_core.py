@@ -9,9 +9,9 @@ sys.path.insert(0, absolute_mock_path)
 absolute_plugin_path = str(Path(__file__).parent.parent.parent.parent.parent.parent.absolute())
 sys.path.insert(0, absolute_plugin_path)
 
-from HomeAssistantPlugin.actions import const as base_const
-from HomeAssistantPlugin.actions.cores.customization_core.customization_core import CustomizationCore
-from HomeAssistantPlugin.actions.cores.customization_core import customization_const
+from HomeAssistantPluginRN.actions import const as base_const
+from HomeAssistantPluginRN.actions.cores.customization_core.customization_core import CustomizationCore
+from HomeAssistantPluginRN.actions.cores.customization_core import customization_const
 
 
 class TestCustomizationCore(unittest.TestCase):

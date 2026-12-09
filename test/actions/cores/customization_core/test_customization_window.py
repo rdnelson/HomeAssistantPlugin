@@ -63,7 +63,7 @@ class TestCustomizationWindow(unittest.TestCase):
         self.mock_gtk_window_init = self.gtk_window_init_patch.start()
 
         # Import after patching
-        from HomeAssistantPlugin.actions.cores.customization_core import customization_window
+        from HomeAssistantPluginRN.actions.cores.customization_core import customization_window
         self.customization_window = customization_window
 
         # Patch instance methods that would require real GTK widgets
