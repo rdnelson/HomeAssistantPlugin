@@ -1,7 +1,7 @@
 {
     "version": "1.1.1",
     "thumbnail": "assets/homeassistant.png",
-    "id": "HomeAssistantPlugin",
+    "id": "HomeAssistantPluginRN",
     "name": "Home Assistant",
     "descriptions": {
         "en_US": "Control your Home Assistant instance from your StreamDeck.",
