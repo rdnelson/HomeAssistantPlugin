@@ -51,7 +51,7 @@ class HomeAssistant(PluginBase):  # pylint: disable=too-few-public-methods
         self.perform_action_action_holder = ActionHolder(
             plugin_base=self,
             action_base=PerformAction,
-            action_id="HomeAssistantPlugin::PerformAction",
+            action_id="HomeAssistantPluginRN::PerformAction",
             action_name=PERFORM_ACTION,
             action_support={
                 Input.Key: ActionInputSupport.SUPPORTED,
@@ -63,7 +63,7 @@ class HomeAssistant(PluginBase):  # pylint: disable=too-few-public-methods
         self.show_icon_action_holder = ActionHolder(
             plugin_base=self,
             action_base=ShowIcon,
-            action_id="HomeAssistantPlugin::ShowIcon",
+            action_id="HomeAssistantPluginRN::ShowIcon",
             action_name=SHOW_ICON,
             action_support={
                 Input.Key: ActionInputSupport.SUPPORTED,
@@ -75,7 +75,7 @@ class HomeAssistant(PluginBase):  # pylint: disable=too-few-public-methods
         self.show_text_action_holder = ActionHolder(
             plugin_base=self,
             action_base=ShowText,
-            action_id="HomeAssistantPlugin::ShowText",
+            action_id="HomeAssistantPluginRN::ShowText",
             action_name=SHOW_TEXT,
             action_support={
                 Input.Key: ActionInputSupport.SUPPORTED,
@@ -87,7 +87,7 @@ class HomeAssistant(PluginBase):  # pylint: disable=too-few-public-methods
         self.level_dial_action_holder = ActionHolder(
             plugin_base=self,
             action_base=LevelDial,
-            action_id="HomeAssistantPlugin::LevelDial",
+            action_id="HomeAssistantPluginRN::LevelDial",
             action_name=LEVEL_DIAL,
             action_support={
                 Input.Key: ActionInputSupport.UNSUPPORTED,

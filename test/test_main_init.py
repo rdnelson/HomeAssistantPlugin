@@ -61,7 +61,7 @@ class TestMainInit(unittest.TestCase):
             call(
                 plugin_base=instance,
                 action_base=perform_action_mock,
-                action_id="HomeAssistantPlugin::PerformAction",
+                action_id="HomeAssistantPluginRN::PerformAction",
                 action_name=PERFORM_ACTION,
                 action_support={
                     Input.Key: ActionInputSupport.SUPPORTED,
@@ -72,7 +72,7 @@ class TestMainInit(unittest.TestCase):
             call(
                 plugin_base=instance,
                 action_base=show_icon_mock,
-                action_id="HomeAssistantPlugin::ShowIcon",
+                action_id="HomeAssistantPluginRN::ShowIcon",
                 action_name=SHOW_ICON,
                 action_support={
                     Input.Key: ActionInputSupport.SUPPORTED,
@@ -83,7 +83,7 @@ class TestMainInit(unittest.TestCase):
             call(
                 plugin_base=instance,
                 action_base=show_text_mock,
-                action_id="HomeAssistantPlugin::ShowText",
+                action_id="HomeAssistantPluginRN::ShowText",
                 action_name=SHOW_TEXT,
                 action_support={
                     Input.Key: ActionInputSupport.SUPPORTED,
@@ -94,7 +94,7 @@ class TestMainInit(unittest.TestCase):
             call(
                 plugin_base=instance,
                 action_base=level_dial_mock,
-                action_id="HomeAssistantPlugin::LevelDial",
+                action_id="HomeAssistantPluginRN::LevelDial",
                 action_name=LEVEL_DIAL,
                 action_support={
                     Input.Key: ActionInputSupport.UNSUPPORTED,
